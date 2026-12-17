@@ -380,7 +380,7 @@ Accuracy measures correct winner selections; log loss and Brier score measure pr
 
 | Season | Scored games | Accuracy | Log loss | Brier score | Updated |
 |---|---:|---:|---:|---:|---|
-| 2026 | 192 | 63.54% | 0.6365 | 0.2234 | Week 13 |
+| 2026 | 207 | 63.29% | 0.6334 | 0.2221 | Week 14 |
 
 </details>
 
